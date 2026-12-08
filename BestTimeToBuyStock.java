@@ -9,6 +9,6 @@ public class BestTimeToBuyStock {
             profit = Math.max(profit,cost);
             mini = Math.min(mini,arr[i]);
         }
-        System.out.println("Maximum Profit is "+profit);
+        System.out.println("Maximum Profit is When "+profit);
     }
 }
