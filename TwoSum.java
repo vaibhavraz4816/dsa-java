@@ -27,6 +27,7 @@ public class TwoSum {
 //        Optimal Approach
 
         Map<Integer,Integer> map = new HashMap<>();
+        Arrays.sort(arr);
         int rem = 0;
         for(int i=0;i<n;i++){
             rem = target-arr[i];
